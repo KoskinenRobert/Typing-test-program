@@ -277,7 +277,7 @@ class program():
             self.root.focus_set()
             if self.own_text_input_entry.get() == "":
                 if self.typing_language == "English1":
-                    file = r"C:\Users\User\PycharmProjects\pythonProject\Kirjoituskokeet\words_english"
+                    file = r"words_english"
                 elif self.typing_language == "English2":
                     file = "top_1000_most_common_words"
                 elif self.typing_language == "Suomi":
