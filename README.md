@@ -6,3 +6,5 @@ words per minute and the accuracy of the typed text. The program also draws a gr
 timestamps.
 
 The font appearing in the typing test and its size can be changed in the settings. Also the test language can be changed.
+
+In the text files in this directory, there are only a few examples what those files could include.
